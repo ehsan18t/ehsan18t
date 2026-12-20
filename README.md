@@ -42,15 +42,6 @@ I write TypeScript at work and Rust after hours. The two came together in [Impor
   <a href="https://crates.io/crates/what-stack"><img src="./assets/whatstack.png" width="49%" alt="what-stack · Detect project roots and technology stacks"></a>
 </p>
 
-<details>
-<summary><strong>Three tests worth a look</strong></summary>
-
-- [What happens when you save a bookmark in a folder another browser just deleted?](https://github.com/ehsan18t/bookmark-sync/blob/f7fd42f98a2b1d90c3f7aaa3de26126f70abbddc/src/core/merge.test.ts#L58-L65)
-- [Can a download manager spot a server sending the wrong bytes?](https://github.com/ehsan18t/wirecatch-oss-dm/blob/bbcd9e2520faee1db43e07e2781a9d8beed33e68/crates/cli/tests/fault_ranges.rs#L88-L104)
-- [What stops one support team from reading another company’s ticket?](https://github.com/ehsan18t/insight-desk/blob/2eea44716c6a5b6dc25db3c2f271a04a39aa5e9b/src/test/tenant-isolation.integration.test.ts#L220-L231)
-
-</details>
-
 ---
 
 [LinkedIn](https://www.linkedin.com/in/ehsan18t/) · [Portfolio](https://ehsankhan.me) · [Email](mailto:ehsan18t@gmail.com) · [Telegram](https://t.me/ehsan18t)
